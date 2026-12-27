@@ -8,9 +8,9 @@ Buka tautan di atas di HP atau laptop, lalu tekan **▶ Main Sekarang**. Tanpa i
 
 | | |
 |---|---|
-| Versi | 8.4 (pembaruan web 25 Desember 2026) |
+| Versi | 8.5 (28 Desember 2026) |
 | Main di browser | https://ahmadsurais-cell.github.io/santriquest2dnuha4/ |
-| APK Android | [SantriQuest2D_v8.4.apk](https://github.com/ahmadsurais-cell/santriquest2dnuha4/raw/main/unduh/SantriQuest2D_v8.4.apk) |
+| APK Android | [SantriQuest2D_v8.5.apk](https://github.com/ahmadsurais-cell/santriquest2dnuha4/raw/main/unduh/SantriQuest2D_v8.5.apk) |
 | Prototipe 3D | [santriquest-3d](https://ahmadsurais-cell.github.io/santriquest2dnuha4/santriquest-3d/) |
 
 ![Layar judul SantriQuest2D v8.1](docs/Pratinjau_Judul_v81.png)
@@ -26,7 +26,7 @@ Buka tautan di atas di HP atau laptop, lalu tekan **▶ Main Sekarang**. Tanpa i
 - **Jam WIB dan jadwal sholat** untuk Cigedang, Luragung, Kuningan
 - **Kebun dan kolam:** menanam sayur dan pohon (harus disiram), memancing ikan
 - **Tampilan kartun**, bisa dikembalikan ke piksel klasik di Menu > Atur
-- **3 slot simpanan** dan tombol layar untuk HP
+- **7 slot simpanan** dan tombol layar untuk HP
 
 ## Main lewat web (tanpa instal)
 
@@ -41,10 +41,10 @@ Buka tautan di atas di HP atau laptop, lalu tekan **▶ Main Sekarang**. Tanpa i
 
 ## Pasang APK di Android
 
-1. **[⬇ Unduh SantriQuest2D_v8.4.apk](https://github.com/ahmadsurais-cell/santriquest2dnuha4/raw/main/unduh/SantriQuest2D_v8.4.apk)**, lalu buka berkasnya di HP Android (5.0 ke atas).
+1. **[⬇ Unduh SantriQuest2D_v8.5.apk](https://github.com/ahmadsurais-cell/santriquest2dnuha4/raw/main/unduh/SantriQuest2D_v8.5.apk)**, lalu buka berkasnya di HP Android (5.0 ke atas).
 2. Izinkan "Instal aplikasi tidak dikenal" bila diminta.
 
-Versi baru bisa dipasang langsung di atas versi lama tanpa uninstall, dan progres tetap tersimpan. Tombol **▶ Main Sekarang** baru ada di versi web; APK v8.4 memakai tombol mulai yang lama.
+Versi baru bisa dipasang langsung di atas versi lama tanpa uninstall, dan progres tetap tersimpan. Sejak v8.5, APK juga memakai tombol **▶ Main Sekarang** seperti versi web.
 
 ## Cara main bareng
 
@@ -87,6 +87,7 @@ Folder [`santriquest-3d/`](santriquest-3d/) berisi prototipe peta 3D yang sudah 
 
 ## Riwayat versi
 
+- **v8.5:** slot simpanan ditambah dari 3 menjadi 7, daftar slot di layar judul bisa digeser. Simpanan lama di Slot 1 sampai 3 tetap aman
 - **Web, 25 Desember 2026:** tombol **▶ Main Sekarang** / **▶ Lanjut Main** di layar judul, tautan disesuaikan dengan nama repo `santriquest2dnuha4`
 - **v8.4:** Gudang (No. 23) dibuat simetris dengan pintu di tengah dan bisa dimasuki (rak dan lemari perlengkapan pondok). Semua gedung kini simetris: tiang di kedua tepi, jendela dan pintu di tengah
 - **v8.3:** Ruang Kelas Diniyah (No. 21) kini bisa dimasuki, terpisah dari Ruang Kelas Diniyah 2 (No. 18)
@@ -117,6 +118,7 @@ Folder [`santriquest-3d/`](santriquest-3d/) berisi prototipe peta 3D yang sudah 
 | `tools/web/` | Tambahan versi web: tombol Pasang, Unduh APK, Layar penuh (`patch_web.py`) |
 | `tools/v6/` | Kode tambahan v6.0 (Misi Guru, tampilan kartun) |
 | `tools/v84/` | Gudang simetris dan bisa dimasuki, gedung simetris (`patch84.py`) |
+| `tools/v85/` | 7 slot simpanan (`patch85.py`) |
 | `tools/v83/` | Pintu dan ruang dalam Ruang Kelas Diniyah No. 21 (`patch83.py`) |
 | `tools/v82/` | Waktu nyata, jadwal sholat, nomor tempat, musuh lebih wajar (`patch82.py` + `v82_waktu.js`) |
 | `tools/v81/` | Ganti nama ke SantriQuest2D (`ganti_nama_2d.py`) |
